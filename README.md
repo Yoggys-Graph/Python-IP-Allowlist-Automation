@@ -61,5 +61,3 @@ Allow list updated. Remaining IP addresses:
 ## Limitations
 
 This is a lab exercise using sample private IP addresses. In production, allow list changes would require approval, logging, backups, and validation before deployment.
-
-Send me a screenshot of the rendered README. Then we will run the script on your phone to get one clean output screenshot as evidence, and this repo will be done.
