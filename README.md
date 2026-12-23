@@ -40,7 +40,9 @@ Manual editing is slow and error-prone. This Python script automates the removal
 
 ```bash
 python update_allow_list.py
+```
 Expected output:
+```text
 Allow list updated. Remaining IP addresses:
 192.168.58.57
 192.168.213.128
